@@ -1,0 +1,22 @@
+# azd
+.azure/
+
+# Node
+node_modules/
+dist/
+.next/
+
+# Python
+__pycache__/
+.venv/
+*.pyc
+
+# Env / secrets
+.env
+.env.*
+local.settings.json
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

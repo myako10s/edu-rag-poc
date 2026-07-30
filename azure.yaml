@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Azure/azure-dev/main/schemas/v1.0/azure.yaml.json
+name: edu-rag-poc
+metadata:
+  template: edu-rag-poc@0.1.0
+
+# アプリコードは今後 src/ 配下に実装する。
+# インフラのみ先行して作成する場合は `azd provision` を使用する。
+services:
+  web:
+    project: ./src/web
+    language: ts
+    host: appservice
+  api:
+    project: ./src/api
+    language: ts
+    host: containerapp
+  ingest:
+    project: ./src/ingest
+    language: python
+    host: function
